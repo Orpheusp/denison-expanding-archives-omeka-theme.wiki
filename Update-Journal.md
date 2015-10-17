@@ -10,4 +10,6 @@
 - ~~Working on~~ Finished **drawer** animation effect in `items/browse.php` that hides the advanced search form by default and shows it when user presses **search** icon. 
   - update 1: added naive implementation for the drawer animation effect, fixing the issue of overflow when adding more "narrow by specific fields" filters.
   - update 2: fixed the issue described in update 1.
+- Added `collections/browse.php` page for displaying collections with a div structure similar to `items/browse.php`
+- Minor changes in CSS attributes for `exhibit-item` class elements used in both `collections/browse.php` and `items/browse.php`.
 
