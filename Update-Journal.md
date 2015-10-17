@@ -7,6 +7,7 @@
 #2015.10.17
 - Rearranged several tiny spots in `items/browse.php` and `items/search-form.php` and changed CSS layouts for them.
 - Added an advanced search form (originated from `items/search-form.php`) in `items/browse.php` so that users can stay in `items/browse.php` page with their search results displayed while modifying their search filters.
-- Working on **drawer** animation effect in `items/browse.php` that hides the advanced search form by default and shows it when user presses **search** icon. 
-  - update 1: added naive implementation for the drawer animation effect, fixing the issue of overflow when adding more "narrow by specific fields" filters
+- ~~Working on~~ Finished **drawer** animation effect in `items/browse.php` that hides the advanced search form by default and shows it when user presses **search** icon. 
+  - update 1: added naive implementation for the drawer animation effect, fixing the issue of overflow when adding more "narrow by specific fields" filters.
+  - update 2: fixed the issue described in update 1.
 
