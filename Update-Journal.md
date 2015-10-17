@@ -3,3 +3,9 @@
 - Modified `items/show.php` so that the layout now supports displaying either a single item related file (image/other files) or multiple item related files.
 - Modified `items/browser.php` so that browser options such as result sorting options, output format options look nicely on the page.
 - Some other minor modification on layout in `items/search-form` and `simple-pages/page/show.php`.
+
+#2015.10.17
+- Rearranged several tiny spots in `items/browse.php` and `items/search-form.php` and changed CSS layouts for them.
+- Added an advanced search form (originated from `items/search-form.php`) in `items/browse.php` so that users can stay in `items/browse.php` page with their search results displayed while modifying their search filters.
+- Working on **drawer** animation effect in `items/browse.php` that hides the advanced search form by default and shows it when user presses **search** icon. 
+
