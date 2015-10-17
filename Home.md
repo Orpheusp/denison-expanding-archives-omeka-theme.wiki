@@ -1,0 +1,1 @@
+This is a simple wiki for the project. More details on updates please checkout `Update Journal` page of this wiki.
