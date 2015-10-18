@@ -12,4 +12,5 @@
   - update 2: fixed the issue described in update 1.
 - Added `collections/browse.php` page for displaying collections with a div structure similar to `items/browse.php`
 - Minor changes in CSS attributes for `exhibit-item` class elements used in both `collections/browse.php` and `items/browse.php`.
+- Overwrote php files of `exhibit-builder` plugin and had them confirm to div structures and layout of this theme.
 
