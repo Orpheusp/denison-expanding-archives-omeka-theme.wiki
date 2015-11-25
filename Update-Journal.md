@@ -15,3 +15,8 @@
 - Overwrote php files of `exhibit-builder` plugin and had them confirm to div structures and layout of this theme.
 - pre-demo on Denison's [Expanding Archive Project](http://expandingarchives.org/) website.
 
+#2015.11.25
+- Added naive implementation of pinterest-like waterfall layout for pages that exhibits any entities, such as `items/browse.php`, `collections/browse.php`, `collections/show.php`, `exhibit-builder/exhibits/browse.php` with Masonry.
+- Resolved the problem where OpenSans was not shown.
+- Working on (actually almost finished) a site plugin project [Waterfall Gallery Layout Omeka Plugin](https://github.com/Orpheusp/waterfall-gallery-layout-omeka-plugin) that create exhibit section with pinterest-like waterfall layout in `exhibit-builder` plugin. 
+- Working responsive layout on smaller screen devices such as mobiles and tablets.
